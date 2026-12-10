@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veedhi's Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Veedhi's Shop</a>
+    <p>Simple finds for everyday life</p>
+    <div class="cart-summary">
+      Cart: <span id="cart-count">0</span> items
+      <span class="divider">|</span>
+      Total: <strong id="cart-total">₹0</strong>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">THE VEEDHI'S STORE</p>
+      <h1>Find something you like.</h1>
+      <p>OR JUST CHILL MAN.</p>
+    </section>
+
+    <section class="shop-section" aria-labelledby="products-heading">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">OUR PRODUCTS</p>
+          <h2 id="products-heading">Shop the collection</h2>
+        </div>
+        <p class="help-text">Prices are shown in Indian rupees. we dont belive in trump</p>
+      </div>
+
+      <div class="product-list" id="product-list"></div>
+
+      <template id="product-card-template">
+        <article class="product-card">
+          <div class="product-picture">
+            <img src="" alt="" loading="lazy">
+          </div>
+          <div class="product-details">
+            <h3 class="product-name"></h3>
+            <p class="product-price"></p>
+            <button class="add-button" data-product-number="">
+              Add to cart
+            </button>
+          </div>
+        </article>
+      </template>
+    </section>
+  </main>
+
+  <footer>
+    END? I DON'T KNOW WHAT ELSE TO WRITE HERE
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
